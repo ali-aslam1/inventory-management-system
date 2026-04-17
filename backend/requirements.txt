@@ -1,0 +1,10 @@
+fastapi
+python-multipart
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+python-jose[cryptography]
+bcrypt>=4.0.0
+python-dotenv
+pydantic[email]
